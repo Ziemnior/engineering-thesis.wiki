@@ -6,7 +6,8 @@ Things used in this project:
 **How to run:**
 1. connect to gateway
 2. setup hostapd (first ``sudo service hostapd stop``, then ``sudo hostapd -d /etc/hostapd/hostapd.conf``) 
-2a. if neded, delete ``/var/ryn/hostapd/wlan0/``
+
+   if needed, delete ``/var/ryn/hostapd/wlan0/``
 3. launch mosquitto server and mosquitto subscription (``mosquito -v``, then ``mosquitto_sub -t '#'``)
 4. launch ``collect_data.py`` with ip address like this ``python collect_data.py -u 'http:192.168.1.80:5000/api/post-record'``
 5. through gateway, connect to sensor, using ssh(command ``ssh 10.10.10.9``)
