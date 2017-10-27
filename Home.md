@@ -13,3 +13,10 @@ Things used in this project:
 5. through gateway, connect to sensor, using ssh(command ``ssh 10.10.10.9``)
 6. launch appropriate python file to recieve data from rfid reader
 7. on the computer, run flask app
+
+OR 
+
+1. plug gateway to the power source
+2. plug sensor to the power source
+
+Need to test it yet.
