@@ -3,7 +3,7 @@ Things used in this project:
 
 
 
-**How to run:**
+**How to run: (OUTDATED, SCROLL FOR NEWER VERSION)**
 1. connect to gateway
 2. setup hostapd (first ``sudo service hostapd stop``, then ``sudo hostapd -d /etc/hostapd/hostapd.conf``) 
 
@@ -17,7 +17,9 @@ Things used in this project:
 6. launch appropriate python file to recieve data from rfid reader
 7. on the computer, run flask app
 
-OR 
+
+
+**How to run, the proper way:**
 
 1. plug gateway to the power source
 2. plug sensor to the power source
