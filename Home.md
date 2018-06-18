@@ -1,7 +1,7 @@
 Things used in this project:
 * [kanban board](https://waffle.io/Ziemnior/engineering-thesis)
 
-
+&nbsp;
 
 **How to run: (OUTDATED, SCROLL FOR NEWER VERSION)**
 1. connect to gateway
@@ -17,11 +17,11 @@ Things used in this project:
 6. launch appropriate python file to recieve data from rfid reader
 7. on the computer, run flask app
 
-
+&nbsp;
+&nbsp;
+&nbsp;
 
 **How to run, the proper way:**
 
 1. plug gateway to the power source
 2. plug sensor to the power source
-
-Need to test it yet.
