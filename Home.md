@@ -3,7 +3,7 @@ Things used in this project:
 
 &nbsp;
 
-**How to run: (OUTDATED, SCROLL FOR NEWER VERSION)**
+**How to run: **
 1. connect to gateway
 2. setup hostapd (first ``sudo service hostapd stop``, then ``sudo hostapd -d /etc/hostapd/hostapd.conf``) 
 
@@ -20,6 +20,9 @@ Things used in this project:
 &nbsp;
 &nbsp;
 &nbsp;
+&nbsp;
+
+It's way more convenient to just put all of this above stuff into crontabs, to change devices into plug-and-play ones. Doing that will let you proceed with following procedure:
 
 **How to run, the proper way:**
 
